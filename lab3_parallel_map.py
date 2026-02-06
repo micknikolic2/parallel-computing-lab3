@@ -7,8 +7,8 @@ import os
 # Constants (adjust as needed for your machine)
 # NUMBER_LIST_SIZE = 200_000  # How many numbers to process
 # VALUES_UPPER_BOUND = 10_000  # Max value for numbers (affects factorial complexity)
-NUMBER_LIST_SIZE = 20  # Reduced for quick testing; increase for real measurement
-VALUES_UPPER_BOUND = 20_000  # Increase/decrease based on runtime
+NUMBER_LIST_SIZE = 200_000  # Reduced for quick testing; increase for real measurement
+VALUES_UPPER_BOUND = 10_000  # Increase/decrease based on runtime
 
 # Determine a reasonable pool size
 DEFAULT_POOL_SIZE = os.cpu_count()
